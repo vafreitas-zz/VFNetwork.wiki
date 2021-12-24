@@ -36,11 +36,11 @@ extension HomeAPI: APIBuilder {
 }
 ```
 
-# POST
+# POST, PUT, PATCH and DELETE.
 
-To configure a route with the post method just configure your httpMethod with **.post** and task with **.requestEncoder** with protocol **VCodable** or other type of task.
+To configure a route with the post, put, patch or delete method just configure your httpMethod with **.post, .put, .patch, .delete** and task with **.requestEncoder** with protocol **VCodable** or other type of task.
 
-For POST request you can choose differente tasks, For example.
+For your request you can choose different tasks, For example.
 
 ### Type of Tasks.
 
@@ -65,6 +65,7 @@ struct ExampleModel: VCodable {
 ```
 
 ### POST Example
+You can do that for PUT, PATCH and DELETE, just choose correct httpMethod and configure your task :).
 
 ```Swift
 enum HomeAPI {
