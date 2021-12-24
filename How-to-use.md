@@ -1,6 +1,4 @@
 
-## How to use
-
 Basically, you need two files to assemble your requests and put Base_URL, Protocol and Environment in your info.plist.
 
 ### Info.plist 
