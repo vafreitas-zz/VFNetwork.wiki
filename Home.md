@@ -1,4 +1,4 @@
-# VFNetwork | Home 
+# VFNetwork
 Welcome to our Wiki, here you will find everything you need to know about VFNetwork.
 
 
