@@ -1,3 +1,31 @@
+# Introduction
+
+You can use VFNetwork to test your api call methods.
+<br>
+<br>
+Basically we take the json file that you will create to simulate your response with the **JSONMockOrchestrator** class and simulate a request with this response. Below you will find examples and how it all works.
+
+
+# Register JSON File
+
+For register your json files in code to simulate responses first you need to create them. you can use that structure for example.
+
+```
+tests
+└───home
+│   └───responses
+│       │   jokesSuccess.json
+│       │   jokesError.json
+│   | HomeViewModelTests.swift
+```
+
+and just register. in example below you can find it something like.
+
+```Swift
+ mock.register(fileNamed: "jokesSuccess") // status code default 200
+ mock.register(fileNamed: "jokesError",  statusCode: 400) // with custom status code
+```
+
 # Testing Endpoints
 
 For your unit tests, you just need to follow example below. or see **Example** project in VFNetwork repository.
