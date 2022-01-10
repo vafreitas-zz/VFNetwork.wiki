@@ -5,7 +5,7 @@ For your unit tests, you just need to follow example below. or see **Example** p
 <br>
 **Important**. You dont need to import VFNetwork in your test class because your project has VFNetwork added in frameworks.
 
-## Example
+## Example with MVVM.
 ```Swift
 import XCTest
 @testable import VFNetwork_Example
